@@ -16,7 +16,7 @@
         "MILESTONESTOOL": "True",
         "MODULESTOOL": "True",
         "PAGESTOOL": "True",
-        "PLANE_API_KEY": "your_plane_api_key_here",
+        "PLANE_API_KEY": "<CHANGE_ME>",
         "PLANE_BASE_URL": "https://api.plane.so",
         "PLANE_KG_INGEST": "true",
         "PLANE_TLS_PROFILE": "system",
