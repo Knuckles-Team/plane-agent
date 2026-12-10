@@ -9,6 +9,7 @@ The `plane-mcp` server serves its packaged skills, prompts and ontology to any c
 ## Delivery mapping
 
 Component: plane-agent connector
+Part: conn.business.plane-agent — plane-agent
 
 Code: ../../plane_agent/__init__.py
 
