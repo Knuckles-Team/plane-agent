@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 from scion_sdk.ingest.live_declaration import load_declaration
 from scion_sdk.ingest.model import EntityRef
-from scion_sdk.ingest.source_sync import _edges  # noqa: PLC2701
+from scion_sdk.ingest.source_sync import _edges
 
 import plane_agent
 
