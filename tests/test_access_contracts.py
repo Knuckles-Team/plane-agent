@@ -165,6 +165,7 @@ def _competency_contracts():
 
 
 @pytest.mark.spec(ROW_ID)
+@pytest.mark.spec("CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006")
 def test_competency_contracts_certified() -> None:
     tools = served_surface(build_server("plane_agent", command_args=[])[1]).tools
     assert (
