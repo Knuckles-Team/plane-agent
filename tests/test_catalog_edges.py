@@ -30,6 +30,11 @@ def _domain_and_range(name: str) -> tuple[str, str] | None:
     return term("domain"), term("range")
 
 
+def _no_refusal(record_id: str, code: str, contract: str) -> None:
+    """The SDK reports a refused link key here; these records carry only valid keys."""
+    raise AssertionError(f"link key refused for {record_id}: {code} ({contract})")
+
+
 @pytest.mark.spec("CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005")
 def test_every_declared_edge_is_an_ontology_property_of_its_record_type() -> None:
     declaration = load_declaration("plane_agent")
@@ -56,11 +61,11 @@ def test_project_and_work_item_references_become_lead_assignee_and_project_edges
     item = {"id": "w1", "assignees": ["u1", "u2"], "project": "p1"}
     leads = {
         (r.relationship, r.target)
-        for _, r in _edges("p1", project, declaration.source("projects"))
+        for _, r in _edges("p1", project, declaration.source("projects"), _no_refusal)
     }
     items = {
         (r.relationship, r.target)
-        for _, r in _edges("w1", item, declaration.source("work-items"))
+        for _, r in _edges("w1", item, declaration.source("work-items"), _no_refusal)
     }
     assert leads == {("projectLedBy", "user:u1")}
     assert items == {
