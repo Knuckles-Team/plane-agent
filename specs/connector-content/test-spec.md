@@ -25,9 +25,11 @@ Run `uv run pytest tests` and `pre-commit run --all-files` from the repository r
 ## Row test entries
 
 - `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R007`: `tests/test_scion_sdk_served.py::test_the_installed_scion_sdk_satisfies_every_declared_requirement` — reads every scion-sdk requirement from pyproject.toml, asserts the installed scion-sdk satisfies each, and drives the SDK RefusalError the served refusals ride on.
+- `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011`: `tests/test_tool_effects.py::test_every_served_tool_states_read_only_destructive_or_an_effect` — builds the real server and asserts every tool states its effect.
 
 ## Failure modes
 
 | Row | Invalid input | Missing dependency | Concurrency or race | Partial failure | Retry and idempotency | Timeout or limit | Authz boundary | Upgrade, migration, rollback |
 |---|---|---|---|---|---|---|---|---|
 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R007` | n/a: the row reads a manifest and the installed distribution, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: an unsatisfied requirement fails the bound test whole | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R007` (the bound test fails when the installed scion-sdk leaves a declared range) |
+| `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011` | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011` (a served tool that states no effect fails the proving test) | n/a: the row declares a static table; it holds no runtime state | n/a: the row declares a static table; it holds no runtime state | n/a: the declaration and the served tools are read together by the proving test | n/a: reading a declaration is repeatable | n/a: the row sets no limit | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011` (the effect declaration is what the caller's approval rules read) | n/a: removing the row restores the prior declaration |
