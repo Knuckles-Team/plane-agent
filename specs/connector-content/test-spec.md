@@ -10,6 +10,9 @@ Governing spec: [spec.md](spec.md).
 | T-004 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R004` | `tests/test_cq_paths.py::test_issue_carries_state_and_priority` | The test finds `state` and `priority` on `Issue` and no null mapping. |
 | T-005 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005` | `tests/test_catalog_edges.py::test_every_declared_edge_is_an_ontology_property_of_its_record_type` | `tests/test_catalog_edges.py::test_every_declared_edge_is_an_ontology_property_of_its_record_type` and `::test_project_and_work_item_references_become_lead_assignee_and_project_edges`. |
 | T-006 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006` | `tests/test_access_contracts.py::test_competency_contracts_certified` (planned) | Test: `tests/test_access_contracts.py::test_competency_contracts_certified` (L2) runs the connector ontology certification and validates each recording against its contract. |
+| T-007 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `plane-delivery-planner` has exactly one row and the row names only tools the prompt holds. |
+| T-008 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `plane-operator` has exactly one row and the row names only tools the prompt holds. |
+| T-009 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `project_tracking_specialist` has exactly one row and the row names only tools the prompt holds. |
 
 ## Negative and boundary cases
 

@@ -206,6 +206,9 @@ None. The constitution check passed.
 - `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R004`: the SDK ontology loader reads `plane_agent/ontology/` when the server builds the `connector` object (`plane_agent/__init__.py:6`).
 - `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005`: the SDK source ingest runner reads the `EdgeSpec` declarations of `plane_agent/connector_sources.py` and writes the edges while it ingests `projects` and `work-items`.
 - `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006`: arbora `fleet.call` reaches the existing read tool of `plane_agent/mcp_server.py`, whose result is validated against the `ac:AccessContract` rows declared in `plane_agent/ontology/access_contracts.ttl`.
+- `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008`: MCP `prompts/list` -> `plane_agent/prompts/plane-delivery-planner.json` served by the SDK from the package.
+- `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009`: MCP `prompts/list` -> `plane_agent/prompts/plane-operator.json` served by the SDK from the package.
+- `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010`: MCP `prompts/list` -> `plane_agent/prompts/project_tracking_specialist.json` served by the SDK from the package.
 
 ## Cross-repo seams
 
