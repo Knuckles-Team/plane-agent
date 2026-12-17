@@ -62,6 +62,22 @@ quarantine records that cannot satisfy that contract; never silently widen a
 tenant scope. Logs and reports should contain counts, status, and opaque
 references only.
 
+## Tool visibility filtering
+
+The server policy limits which tools a client can see. It comes from the
+`MCP_ENABLED_TOOLS` / `MCP_DISABLED_TOOLS` and `MCP_ENABLED_TAGS` /
+`MCP_DISABLED_TAGS` variables (comma-separated) or the `--tools` / `--toolsets` and
+`--disabled-tools` / `--disabled-toolsets` startup flags. The filter is implemented by
+`scion-sdk`.
+
+An HTTP client may only narrow that policy, never widen it. Allow-lists intersect with the
+server policy and deny-lists are added to it. A client narrows through query parameters
+(`tools`, `toolsets`, `disabled_tools`, `disabled_toolsets`, `tags`, `disabled_tags`) or
+headers (`x-mcp-enabled-tools`, `x-mcp-disabled-tools`, `x-mcp-enabled-tags`,
+`x-mcp-disabled-tags`), for example `?tools=tool1,tool2&tags=tag1`. A malformed filter,
+and a free-text query filter (`q`, `query`, `search`), expose no tools at all. There is no
+semantic tool resolution.
+
 ## Deployment verification
 
 1. Validate the capability bundle and skill metadata against the installed tool
