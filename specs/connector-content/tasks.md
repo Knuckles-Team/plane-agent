@@ -14,3 +14,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Tasks run p
 - [ ] T008 [US1] CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008 Plane delivery planner agent.
 - [ ] T009 [US1] CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009 Plane operator agent.
 - [ ] T010 [US1] CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010 Plane Project Tracking Specialist agent.
+- [ ] T011 [US1] CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011 The connector declares what it provides to the core.

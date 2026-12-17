@@ -13,6 +13,7 @@ Governing spec: [spec.md](spec.md).
 | T-007 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `plane-delivery-planner` has exactly one row and the row names only tools the prompt holds. |
 | T-008 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `plane-operator` has exactly one row and the row names only tools the prompt holds. |
 | T-009 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `project_tracking_specialist` has exactly one row and the row names only tools the prompt holds. |
+| T-010 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R011` | `tests/test_connector_declaration.py::test_the_declaration_names_only_what_the_connector_serves` | Test: every named tool and parameter is served. |
 
 ## Negative and boundary cases
 
@@ -31,3 +32,4 @@ Run `uv run pytest tests` and `pre-commit run --all-files` from the repository r
 | Row | Invalid input | Missing dependency | Concurrency or race | Partial failure | Retry and idempotency | Timeout or limit | Authz boundary | Upgrade, migration, rollback |
 |---|---|---|---|---|---|---|---|---|
 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R007` | n/a: the row reads a manifest and the installed distribution, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: an unsatisfied requirement fails the bound test whole | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R007` (the bound test fails when the installed scion-sdk leaves a declared range) |
+| `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008` | n/a: the declaration is authored code | n/a: it needs only the SDK | n/a: read once at start | n/a: built whole | n/a: deterministic | n/a: bounded | n/a: it gates certification only | n/a: older SDKs never import the module |
