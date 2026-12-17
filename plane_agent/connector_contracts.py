@@ -80,3 +80,11 @@ ROLES = (
     BusinessRole("delivery-planner", ("verify-workspace", "plan-cycle", "plan-modules-and-milestones", "plan-epics-and-initiatives", "configure-project-model", "retire-plane-objects", "browse-projects", "find-work-items"), "Plans cycles, modules, milestones, epics and initiatives and keeps the project model tidy."),
 )
 # fmt: on
+
+#: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
+#: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
+EFFECTS = {
+    "plane_ingest_cycles": "write",
+    "plane_ingest_projects": "write",
+    "plane_ingest_work_items": "write",
+}
