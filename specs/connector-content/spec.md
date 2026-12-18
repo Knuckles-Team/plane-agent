@@ -80,9 +80,6 @@ The fleet operator and the engine rely on this behaviour of `plane-agent`: Subsy
 - **FR-004**: Competency-question paths. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R004`.
 - **FR-005**: Owner and assignee edges. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005`.
 - **FR-006**: Declare access contracts for the competency reads of plane-agent. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006`.
-- **FR-007**: Plane delivery planner agent. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008`.
-- **FR-008**: Plane operator agent. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009`.
-- **FR-009**: Plane Project Tracking Specialist agent. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010`.
 
 ## Success Criteria
 
@@ -92,9 +89,6 @@ The fleet operator and the engine rely on this behaviour of `plane-agent`: Subsy
 - **SC-004**: The test finds `state` and `priority` on `Issue` and no null mapping. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R004`.
 - **SC-005**: `tests/test_catalog_edges.py::test_every_declared_edge_is_an_ontology_property_of_its_record_type` and `::test_project_and_work_item_references_become_lead_assignee_and_project_edges`. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005`.
 - **SC-006**: Test: `tests/test_access_contracts.py::test_competency_contracts_certified` (L2) runs the connector ontology certification and validates each recording against its contract. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006`.
-- **SC-007**: The prompt `plane-delivery-planner` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008`.
-- **SC-008**: The prompt `plane-operator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009`.
-- **SC-009**: The prompt `project_tracking_specialist` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010`.
 
 ## Assumptions
 
@@ -111,6 +105,3 @@ The fleet operator and the engine rely on this behaviour of `plane-agent`: Subsy
 | FR-004 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R004` | plan.md Production caller chain | T-004 | tests/test_cq_paths.py::test_issue_carries_state_and_priority |
 | FR-005 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R005` | plan.md Production caller chain | T-005 | tests/test_catalog_edges.py::test_every_declared_edge_is_an_ontology_property_of_its_record_type |
 | FR-006 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R006` | plan.md Production caller chain | T-006 | tests/test_access_contracts.py::test_competency_contracts_certified |
-| FR-007 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008` | [plan.md](plan.md) | T-007 | [test-spec.md](test-spec.md) |
-| FR-008 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009` | [plan.md](plan.md) | T-008 | [test-spec.md](test-spec.md) |
-| FR-009 | `CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010` | [plan.md](plan.md) | T-009 | [test-spec.md](test-spec.md) |

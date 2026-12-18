@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-# spec: CONN-PLANE-AGENT-CONNECTOR-CONTENT-R008, CONN-PLANE-AGENT-CONNECTOR-CONTENT-R009, CONN-PLANE-AGENT-CONNECTOR-CONTENT-R010
+# spec:
 
 ROOT = Path(__file__).resolve().parents[1]
 PROMPTS = {
