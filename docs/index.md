@@ -1,16 +1,23 @@
-# plane-agent
+# Plane
 
-ecosystem — typed, deterministic tools over the Plane REST API for projects,
-work items, cycles, modules, and the rest of the Plane work-management surface.
+Connects to Plane projects and lists cycles, epics, modules and work items, then creates issues, adds comments and logs work.
 
-!!! info "Official documentation"
-    This site is the canonical reference for `plane-agent`, maintained alongside every
-    release.
+**Ask your agent**
 
-[![PyPI](https://img.shields.io/pypi/v/plane-agent)](https://pypi.org/project/plane-agent/)
-![MCP Server](https://badge.mcpx.dev?type=server 'MCP Server')
-[![License](https://img.shields.io/pypi/l/plane-agent)](https://github.com/Knuckles-Team/plane-agent/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/Knuckles-Team/plane-agent)
+- Which work items are in the current cycle?
+- How much time was logged on this project?
+- What modules and milestones are still open?
+
+**Use it through Arbora.** Connect your assistant once with `arbora plugin install --harness <your harness>`,
+then ask in plain words, or look for its tools with `find(intent="Plane tools")`. [How to use Arbora](/use/).
+
+**Install it on its own**
+
+```
+pip install plane-agent
+```
+
+**What needs your approval.** Anything that changes data asks first, for example `plane_add_work_items_to_cycle`, `plane_add_work_items_to_milestone`, `plane_add_work_items_to_module`, `plane_archive_module`.
 
 ## Overview
 
