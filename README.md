@@ -1,4 +1,7 @@
 # Plane Agent
+
+[![Pages](https://img.shields.io/badge/pages-plane--agent-blue)](https://knuckles-team.github.io/plane-agent/) [![Canopy](https://img.shields.io/badge/canopy-plane--agent-green)](https://knuckles-team.github.io/architecture/#repo=plane-agent) [![Org](https://img.shields.io/badge/org-knuckles--team-lightgrey)](https://knuckles-team.github.io/)
+
 ## CLI or API | MCP
 
 ![PyPI - Version](https://img.shields.io/pypi/v/plane-agent)

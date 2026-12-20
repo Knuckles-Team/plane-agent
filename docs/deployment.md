@@ -238,7 +238,7 @@ this as a tool.
 
 ## Register with an MCP client
 
-Add to the operator's client's `mcp_config.json`:
+Add to your client's `mcp_config.json`:
 
 ```json
 {
